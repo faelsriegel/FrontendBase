@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SLICE Signature Studio</title>
+  <meta name="description" content="Gerador de assinaturas de email — SLICE">
+  <link rel="icon" href="assets/img/Logo4.png">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+
+<body data-page="login">
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <div class="split">
+    <!-- Lado esquerdo: hero -->
+    <aside class="split__left">
+      <img class="brand-logo" src="assets/img/Ativo 3.svg" alt="Slice">
+
+      <div class="split__center">
+        <div class="hero anim-fade-up">
+        <p class="hero__eyebrow">Signature Studio</p>
+        <h1 class="hero__title">
+          Assinaturas de email<br>
+          para a <em>equipe slice</em>.
+        </h1>
+        <p class="hero__sub">
+          Padronize, personalize e mantenha a identidade visual da Slice em cada mensagem enviada.
+        </p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Lado direito: formulario -->
+    <main class="split__right">
+      <div class="form-wrap anim-fade-up anim-fade-up--d1">
+        <h2 class="form-title">Acesse sua conta</h2>
+        
+
+        <form data-form="login" novalidate>
+          <div class="field">
+            <label class="field__label" for="login-identifier">Usuario ou email</label>
+            <input
+              class="field__input"
+              type="text"
+              id="login-identifier"
+              name="email"
+              placeholder="voce@slice.global"
+              autocomplete="username"
+              required>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="login-password">Senha</label>
+            <input
+              class="field__input"
+              type="password"
+              id="login-password"
+              name="password"
+              placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;"
+              autocomplete="current-password"
+              required>
+          </div>
+
+          <div class="field-row">
+            <label class="field-row__label">
+              <input type="checkbox" id="remember">
+              Manter conectado
+            </label>
+          </div>
+
+          <p class="feedback feedback--error" id="form-message" role="alert"></p>
+
+          <button type="submit" class="btn btn--primary btn--full">Acessar</button>
+        </form>
+      </div>
+    </main>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
